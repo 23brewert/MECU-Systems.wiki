@@ -1,1 +1,1 @@
-###### Note: All systems MUST be registered or our system will be disabled.
+###### Note: All systems MUST be registered or your system will be disabled.
